@@ -21,7 +21,7 @@ const App = () => (
       <CartProvider>
         <Toaster />
         <Sonner />
-        <BrowserRouter>
+        <BrowserRouter basename="/kamalsClothes">
           <Routes>
             <Route path="/" element={<Index />} />
             <Route path="/products" element={<Products />} />
